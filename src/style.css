@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: primary-font;
+  src: url(../public/fonts/Estedad-Regular.ttf);
+}
+
+html, body {
+  font-family: primary-font, sans-serif;
+}
